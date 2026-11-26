@@ -1,58 +1,44 @@
 <!doctype html>
 <html lang="en">
-  <head>
-    <script  type="text/javascript" src="css/pico.classless.lime.min.css"></script>
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Solace-AI</title>
+<meta name="description" content="Project website for Solace-AI">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Source+Sans+3:ital,wght@0,400;0,600;0,700;1,400&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="css/site.css">
+</head>
+<body>
 
-    <meta charset="utf-8" />
-    <meta name="viewport" content="width=device-width, initial-scale=1" />
-    
-    <title>Solace-AI</title>
-    <meta name="description" content="Project website for Solace-AI" />
+<header class="site-header">
+  <div class="wrap">
+    <a href="./"><img src="img/solacelogo.svg" alt="Solace-AI home" width="210"></a>
+    <nav aria-label="Main">
+      <a href="#about">About</a>
+      <a href="#our-approach">Our approach</a>
+      <a href="#team">Team</a>
+      <a href="#funding">Funding</a>
+      <a href="deeper/">DEEPER</a>
+    </nav>
+  </div>
+</header>
 
-    
-    <link
-      rel="stylesheet"
-      href="https://cdn.jsdelivr.net/npm/@picocss/pico@2.0.6/css/pico.classless.min.css"
-    />
-    <style>
-      /* On narrow screens, put the menu below the logo so both fit */
-      @media (max-width: 767px) {
-        header nav, header nav ul:last-of-type { flex-wrap: wrap; }
-      }
-    </style>
-  </head>
-  <body>
-    <header>
-      
-      <nav>
-        <ul>
-          <li><img src="img/solacelogo.svg" width="300"/></li>    
-        </ul>
-        
-        <ul>
-          <li><a href="#about">About</a></li>
-          <li><a href="#our-approach">Our approach</a></li>
-          <li><a href="#team">Team</a></li>
-          <li><a href="#funding">Funding</a></li>
-          <li><a href="deeper/">DEEPER</a></li>
-        </ul>
-      </nav>
-      <strong>Synthesising Online Literature on Adaptation to Climate Emergencies</strong>
+<main class="wrap">
 
-    </header>
+  <div class="hero">
+    <h1><b>S</b>ynthesising <b>O</b>nline <b>L</b>iterature on <b>A</b>daptation to <b>C</b>limate <b>E</b>mergencies</h1>
+  </div>
 
-            
-      <main>
-
-
-  <article>
+<article class="card">
         <h2>Solace-AI Ethiopia blog</h2>
           <p><a href="ethiopia_blog.html">Read more about our recent work in Ethiopia, </a> hosted by the University of Jigjiga.</p>
           
         </article>
 
             <section id="about">            
-            <h5>About</h5>
+            <h2>About</h2>
             <p>SOLACE-AI is a project aiming to create real-time evidence synthesis
             to support policy and humanitarian responses to climate-change health
             emergencies. Our team will co-create the system with policy makers,
@@ -73,11 +59,7 @@
               the diverse question types that SOLACE-AI will address—and rigorously
               evaluate its outputs to determine its fitness-for-use.</p>
             <figure id="casestudy-table">
-              <table>
-                <colgroup>
-                <col style="width: 19%" />
-                <col style="width: 80%" />
-                </colgroup>
+              <div class="table-wrap"><table>
                 <thead>
                 <tr>
                 <th>Case study setting</th>
@@ -112,7 +94,7 @@
                 <td>Managing impact of climate change on respiratory disease</td>
                 </tr>
                 </tbody>
-                </table>
+                </table></div>
                 <figcaption>Initial proposals for case studies</figcaption>
             </figure>
             <figure>
@@ -128,7 +110,7 @@
             ultimately improve the lives of affected community residents.</p>
         </section>
         <section id="our-approach">
-          <h5>Our Approach</h5>
+          <h2>Our Approach</h2>
 <p>The research is structured in five workstreams running throughout the
 project. In Workstream 1, we will engage with users to co-design the
 system. Workstreams 2–4 will develop and test the new computational
@@ -138,8 +120,8 @@ critically appraised summaries (Workstream 3), and synthesis (Workstream
 4). Workstream 5 comprises rigorous assessment of scientific validity of
 the components and the overall system, deployed in diverse case
 studies. </p>
-<p><strong>Workstream 1. Engagement and co-creation of the system with
-global partners (Fairall/Pollitt)</strong></p>
+<h3>Workstream 1. Engagement and co-creation of the system with
+global partners (Fairall/Pollitt)</h3>
 <p>Problem statement: Low-and-middle-income countries disproportionately
 experience the impacts of climate change. It is critical to work with
 populations, policy makers, humanitarian and health professionals living
@@ -164,13 +146,7 @@ will define six case studies: examples of urgent problems faced by
 specific communities. These case studies will provide a focus for both
 the design of SOLACE-AI and its real-world evaluation (in Workstream
 5).</p>
-<table>
-<colgroup>
-<col style="width: 100%" />
-</colgroup>
-<tbody>
-<tr>
-<td><em>Example case study: Addressing mental health and substance abuse
+<div class="callout"><p><em>Example case study: Addressing mental health and substance abuse
 problems in populations affected by climate change in
 Ethiopia</em><br><br>The Somali region of eastern Ethiopia has a long
 history of nomadic pastoral living, a traditional way of life for
@@ -183,13 +159,7 @@ led to escalating mental health problems, including suicide and
 substance abuse. Yet mental health services in the Somali region of
 Ethiopia are woefully inadequate. In this case study we will investigate
 whether SOLACE-AI could support evidence-based responses to this
-crisis.</td>
-</tr>
-<tr>
-<td></td>
-</tr>
-</tbody>
-</table>
+crisis.</p></div>
 <p>To maximise policy impact, we will hold two Policy Labs (month six in
 Addis Ababa, Ethiopia; and year two online). Policy Labs,
 pioneered by King’s Policy Institute bring together key decision makers,
@@ -203,9 +173,9 @@ emergencies. Through follow-on activities—e.g., implementation
 workshops—we will generate lasting investment by participants,
 developing a valuable network of advisors and champions to support
 development and implementation.</p>
-<p><strong>Workstream 2. Methods for automatically identifying evidence
+<h3>Workstream 2. Methods for automatically identifying evidence
 needed to address climate health problems
-(Wallace/Marshall)</strong></p>
+(Wallace/Marshall)</h3>
 <p>Problem statement: The evidence needed to address climate health
 impacts is overwhelming, and new publications accumulate daily. Existing
 interfaces to the literature are based predominantly on keyword search,
@@ -257,8 +227,8 @@ tokens indicating that a study should be included. This will permit
 direct comparison between DPR and LLM-based methods. We will then
 experiment with eliciting reasons for exclusion to allow users to verify
 automated decisions. </p>
-<p><strong>Workstream 3. Automated critical summaries of individual
-evidence reports (Marshall/Wallace)</strong></p>
+<h3>Workstream 3. Automated critical summaries of individual
+evidence reports (Marshall/Wallace)</h3>
 <p>Problem statement: LLMs are effective at summarising documents, but
 they take author text at face value. But research synthesis requires
 that evidence is critically appraised so that more weight is placed on
@@ -299,8 +269,8 @@ Network (CNN) models for risk of bias assessment in randomised trials. Here we w
 adopt an LLM (such as Mistral), and treat risk of bias prediction as a
 text-to-text problem for each quality prompt, generating (a) an
 assessment (yes/no/can’t tell) and (b) a rationale supporting this. </p>
-<p><strong>Workstream 4. Automated, scientifically robust, synthesis
-(Marshall/Mishra/Wallace)</strong></p>
+<h3>Workstream 4. Automated, scientifically robust, synthesis
+(Marshall/Mishra/Wallace)</h3>
 <p>Problem statement: SOLACE-AI must synthesise evidence from published
 and unpublished reports that align with user preferences and aggregate
 the key semi-structured data from sources appropriately and
@@ -333,9 +303,9 @@ explicit aggregation steps to put the given evidence together. We plan
 to incorporate state-of-the-art machine learning translation approaches
 (including emerging low-resource language LLMs) to provide
 evidence in users’ local languages.</p>
-<p><strong>Workstream 5. Evaluation of the methods
+<h3>Workstream 5. Evaluation of the methods
 (Trikalinos/Shrikhande), and the final synthesis system
-(Warfa/Abdulahi)</strong></p>
+(Warfa/Abdulahi)</h3>
 <p>Problem statement: We need to evaluate the utility of the new
 technologies we develop, both in terms of scientific validity and in
 their ability to impact policy, humanitarian responses, and affected
@@ -377,7 +347,7 @@ the system in practice, and understand and overcome barriers to
 impact.</p>
         </section>
         <section id="team">
-            <h5>Research Team</h5>
+            <h2>Research Team</h2>
             <ul>
             <li>Iain Marshall (King’s College London)</li>
             <li>Byron Wallace (Northeastern University)</li>
@@ -393,8 +363,17 @@ impact.</p>
         </section>
 
         <section id="funding">
-            <h5>Funding</h5>
+            <h2>Funding</h2>
             <p>This project is funded by <a href="https://wellcome.org/">Wellcome</a></p>
         </section>
-    </main>
-  </body>
+
+</main>
+
+<footer>
+  <div class="wrap">
+    <p><strong>Solace-AI</strong> &middot; Synthesising Online Literature on Adaptation to Climate Emergencies</p>
+  </div>
+</footer>
+
+</body>
+</html>
