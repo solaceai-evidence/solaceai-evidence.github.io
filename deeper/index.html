@@ -1,0 +1,190 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>DEEPER | Solace-AI</title>
+<meta name="description" content="DEEPER: a draft framework for evaluating the quality of AI-generated deep research evidence reports, from the Solace-AI project.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Source+Sans+3:ital,wght@0,400;0,600;0,700;1,400&display=swap" rel="stylesheet">
+<style>
+  /* Colours follow the Solace-AI logo and the DEEPER workshop summary page */
+  :root{
+    --ink:#222629;
+    --ink-2:#41474c;
+    --ink-3:#5f676e;
+    --rule:#e3e6e8;
+    --green:#98ca3c;
+    --green-deep:#557a14;
+    --blue:#758bc6;
+    --blue-deep:#4f63a0;
+    --tint:#f6f8f1;
+    --tint-blue:#f1f3fa;
+  }
+  *{box-sizing:border-box;}
+  html{-webkit-text-size-adjust:100%;scroll-behavior:smooth;}
+  body{
+    margin:0;background:#fff;color:var(--ink-2);
+    font-family:"Source Sans 3",system-ui,-apple-system,sans-serif;
+    font-size:1.0625rem;line-height:1.6;
+  }
+  a{color:var(--blue-deep);}
+  a:focus-visible{outline:3px solid var(--blue);outline-offset:2px;}
+  img{max-width:100%;}
+  .wrap{max-width:900px;margin:0 auto;padding:0 24px;}
+
+  .site-header{border-bottom:1px solid var(--rule);}
+  .site-header .wrap{
+    display:flex;justify-content:space-between;align-items:center;
+    flex-wrap:wrap;gap:12px 24px;padding-top:16px;padding-bottom:16px;
+  }
+  .site-header img{display:block;width:210px;height:auto;}
+  .site-header nav{display:flex;gap:22px;font-weight:600;}
+  .site-header nav a{text-decoration:none;}
+  .site-header nav a:hover{text-decoration:underline;}
+  .site-header nav a[aria-current="page"]{
+    color:var(--ink);border-bottom:3px solid var(--green);
+  }
+
+  .hero{padding:44px 0 8px;}
+  .hero .deeper-logo{display:block;height:76px;width:auto;margin-bottom:24px;}
+  h1{
+    color:var(--ink);font-size:clamp(1.55rem,4.2vw,2.1rem);
+    line-height:1.2;letter-spacing:-.01em;margin:0 0 14px;
+  }
+  h1 b{color:var(--green-deep);}
+  .lede{font-size:1.2rem;margin:0;}
+
+  section{padding-top:38px;}
+  h2{
+    color:var(--ink);font-size:.9rem;letter-spacing:.12em;
+    text-transform:uppercase;margin:0;
+  }
+  h2::after{
+    content:"";display:block;width:48px;height:3px;border-radius:2px;
+    background:var(--green);margin-top:10px;
+  }
+
+  .docs{list-style:none;margin:22px 0 0;padding:0;display:grid;gap:14px;}
+  .docs a{
+    display:flex;justify-content:space-between;align-items:center;gap:18px;
+    border:1px solid var(--rule);border-left:5px solid var(--green);
+    border-radius:8px;padding:16px 20px;text-decoration:none;color:var(--ink-2);
+  }
+  .docs li:nth-child(2n) a{border-left-color:var(--blue);}
+  .docs a:hover{background:var(--tint);}
+  .docs .title{display:block;color:var(--blue-deep);font-weight:700;font-size:1.12rem;line-height:1.3;}
+  .docs a:hover .title{text-decoration:underline;}
+  .docs .desc{display:block;font-size:.98rem;line-height:1.45;margin-top:3px;}
+  .docs .type{
+    flex:0 0 auto;font-size:.76rem;font-weight:700;letter-spacing:.06em;
+    color:var(--ink-3);border:1px solid var(--rule);border-radius:4px;
+    padding:2px 8px;background:#fff;
+  }
+  .note{
+    background:var(--tint-blue);border:1px solid #d6dcef;border-radius:8px;
+    padding:12px 18px;margin:22px 0 0;font-size:.98rem;
+  }
+
+  .domains{
+    list-style:none;margin:22px 0 0;padding:0;
+    border:1px solid var(--rule);border-radius:8px;overflow:hidden;
+  }
+  .domains li{display:flex;align-items:center;gap:14px;padding:11px 16px;color:var(--ink);font-weight:600;}
+  .domains li + li{border-top:1px solid var(--rule);}
+  .domains span{
+    flex:0 0 30px;height:30px;border-radius:5px;display:grid;place-items:center;
+    background:var(--green-deep);color:#fff;font-weight:700;
+  }
+  .domains li:nth-child(2n) span{background:var(--blue-deep);}
+
+  footer{margin-top:56px;border-top:1px solid var(--rule);background:var(--tint);}
+  footer .wrap{padding-top:26px;padding-bottom:30px;font-size:.96rem;}
+  footer p{margin:0 0 6px;}
+
+  @media(max-width:560px){
+    .wrap{padding:0 18px;}
+    .site-header img{width:170px;}
+    .hero{padding-top:30px;}
+    .hero .deeper-logo{height:56px;}
+    .docs a{padding:14px 16px;gap:12px;}
+  }
+</style>
+</head>
+<body>
+
+<header class="site-header">
+  <div class="wrap">
+    <a href="../"><img src="../img/solacelogo.svg" alt="Solace-AI home" width="210"></a>
+    <nav aria-label="Main">
+      <a href="../">Home</a>
+      <a href="./" aria-current="page">DEEPER</a>
+    </nav>
+  </div>
+</header>
+
+<main class="wrap">
+
+  <div class="hero">
+    <img class="deeper-logo" src="../deeper-logo.svg" alt="DEEPER">
+    <h1><b>D</b>eep r<b>E</b>search <b>E</b>valuation <b>P</b>rotocol for <b>E</b>vidence <b>R</b>eviews</h1>
+    <p class="lede">DEEPER is a framework we are co-developing to evaluate the quality of AI-generated deep research reports. It is part of the <a href="../">Solace-AI</a> project.</p>
+  </div>
+
+  <section id="materials">
+    <h2>Draft materials</h2>
+    <p class="note"><strong>These are working drafts.</strong> They will be refined through a Delphi study and are likely to change.</p>
+    <ul class="docs">
+      <li><a href="docs/DEEPER_Framework_DRAFT.pdf">
+        <span><span class="title">DEEPER Framework (draft, November 2026)</span>
+        <span class="desc">A concise version of the framework: pre-assessment context and the items in each domain.</span></span>
+        <span class="type">PDF</span></a></li>
+      <li><a href="docs/DEEPER_Framework_Guidance_DRAFT.pdf">
+        <span><span class="title">Guidance document (draft, November 2026)</span>
+        <span class="desc">Signalling questions, elaboration, and criteria for domain-level judgements.</span></span>
+        <span class="type">PDF</span></a></li>
+      <li><a href="docs/DEEPER_Decision_Trees_Delphi_Round_1.pdf">
+        <span><span class="title">Decision trees (Delphi round 1)</span>
+        <span class="desc">A one-page decision tree for each of the five domains.</span></span>
+        <span class="type">PDF</span></a></li>
+    </ul>
+  </section>
+
+  <section id="domains">
+    <h2>The five domains</h2>
+    <p>Each domain is judged as <em>low concern</em>, <em>some concerns</em>, or <em>high concern</em>. These judgements inform an overall assessment of the report.</p>
+    <ul class="domains">
+      <li><span>A</span>Selection of Evidence</li>
+      <li><span>B</span>Evidence Quality</li>
+      <li><span>C</span>Citations &amp; Fidelity of Data to the Source</li>
+      <li><span>D</span>Synthesis &amp; Conclusions</li>
+      <li><span>E</span>Structure &amp; Usability</li>
+    </ul>
+  </section>
+
+  <section id="co-development">
+    <h2>Co-development</h2>
+    <ul class="docs">
+      <li><a href="../qmWE4wNMKPwkw63.html">
+        <span><span class="title">Co-development workshop summary</span>
+        <span class="desc">Discussion from our workshop of 11 June 2026. The candidate domains have been revised since then.</span></span>
+        <span class="type">WEB</span></a></li>
+      <li><a href="../DEEPER_Information_Sheet_v1.0.pdf">
+        <span><span class="title">Participant information sheet (v1.0)</span>
+        <span class="desc">About the co-development study, including the workshop and Delphi study, with contact details.</span></span>
+        <span class="type">PDF</span></a></li>
+    </ul>
+  </section>
+
+</main>
+
+<footer>
+  <div class="wrap">
+    <p>King&rsquo;s College London is the sponsor of this research (ethical clearance reference MRA-25/26-55176).</p>
+    <p>Funded by <a href="https://wellcome.org/">Wellcome</a> (grant number 313618/Z/24/Z).</p>
+  </div>
+</footer>
+
+</body>
+</html>
