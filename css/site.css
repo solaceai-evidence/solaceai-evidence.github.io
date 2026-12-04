@@ -129,3 +129,19 @@ section[id]{scroll-margin-top:8px;}
 /* ===== Blog posts ===== */
 article figure img{border-radius:8px;max-height:640px;width:auto;}
 .back{margin-top:38px;padding-top:20px;border-top:1px solid var(--rule);font-weight:600;}
+
+/* ===== Sign-up ===== */
+.signup{
+  margin-top:26px;padding:18px 22px;background:var(--tint);
+  border-left:5px solid var(--green);border-radius:8px;
+}
+.signup p{margin:0;color:var(--ink);}
+.signup p + p{margin-top:12px;}
+.signup .small{font-size:.95rem;color:var(--ink-2);}
+.button{
+  display:inline-block;background:var(--green-deep);color:#fff;
+  font-weight:700;font-size:1.12rem;text-decoration:none;
+  padding:11px 24px;border-radius:6px;
+}
+.button:hover{background:#44630f;}
+@media(max-width:560px){.button{display:block;text-align:center;}}
