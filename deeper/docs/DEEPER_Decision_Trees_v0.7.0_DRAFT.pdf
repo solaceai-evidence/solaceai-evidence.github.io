@@ -1,7 +1,7 @@
 %PDF-1.3
-%“Œ‹ž ReportLab Generated PDF document (opensource)
+%âãÏÓ
 1 0 obj
-<<
+<</FStamp 21 0 R
 /F1 2 0 R
 >>
 endobj
@@ -20,7 +20,7 @@ Gb"-VpK&'NhT,.Nk+]X"3Cgoe(_FNR'p0b%Ll*$7`LJVl>'%tuc=qFG#uMC68WkmR%+!>S*SY#6B`u*#
 endobj
 4 0 obj
 <<
-/Contents 16 0 R /MediaBox [ 0 0 595.2756 841.8898 ] /Parent 15 0 R /Resources <<
+/Contents [16 0 R 22 0 R] /MediaBox [ 0 0 595.2756 841.8898 ] /Parent 15 0 R /Resources <<
 /Font 1 0 R /ProcSet [ /PDF /Text /ImageB /ImageC /ImageI ] /XObject <<
 /FormXob.7deb9f76158b78c4d5d018b169b579df 3 0 R
 >>
@@ -40,7 +40,7 @@ Gb"-VpK&#2+33n9AsJP+4&Q4o;,IpP05Ge!#`&YL-MFm*%ICbP(9glEY8mWE!<j5&4UKGSZQ$4o1C6WL
 endobj
 6 0 obj
 <<
-/Contents 17 0 R /MediaBox [ 0 0 595.2756 841.8898 ] /Parent 15 0 R /Resources <<
+/Contents [17 0 R 23 0 R] /MediaBox [ 0 0 595.2756 841.8898 ] /Parent 15 0 R /Resources <<
 /Font 1 0 R /ProcSet [ /PDF /Text /ImageB /ImageC /ImageI ] /XObject <<
 /FormXob.c40441cf87cc06b37ac95924f5c49491 5 0 R
 >>
@@ -60,7 +60,7 @@ Gb"-VG?Ya6hoG6lZV!gQ*U+[j.OnorAaQW@!@oWoltmIP_;6\O!IFus<tkc?'NCn&,i"`Uh3\Y>8K`k9
 endobj
 8 0 obj
 <<
-/Contents 18 0 R /MediaBox [ 0 0 595.2756 841.8898 ] /Parent 15 0 R /Resources <<
+/Contents [18 0 R 24 0 R] /MediaBox [ 0 0 595.2756 841.8898 ] /Parent 15 0 R /Resources <<
 /Font 1 0 R /ProcSet [ /PDF /Text /ImageB /ImageC /ImageI ] /XObject <<
 /FormXob.afee7d7ce152998655f383a9bfade5d6 7 0 R
 >>
@@ -80,7 +80,7 @@ Gb"-VpKNjEgW/hKVCE.ohFiSG+GpR4mY,ugZ;Eji"l+nnlE5L&/Lhr^77G%HJ-uKjmj(#N9cIS#bA[:M
 endobj
 10 0 obj
 <<
-/Contents 19 0 R /MediaBox [ 0 0 595.2756 841.8898 ] /Parent 15 0 R /Resources <<
+/Contents [19 0 R 25 0 R] /MediaBox [ 0 0 595.2756 841.8898 ] /Parent 15 0 R /Resources <<
 /Font 1 0 R /ProcSet [ /PDF /Text /ImageB /ImageC /ImageI ] /XObject <<
 /FormXob.a5a4088cf394dc847411bcfac0a89504 9 0 R
 >>
@@ -100,7 +100,7 @@ Gb"-VoikDMs7c%Jk,?&u%,Ia(2@=VO#9@8^JoU-:(5Ue(N?[#GW.53^9"-Vjgm@"<[o3\pqE<]-kMo`1
 endobj
 12 0 obj
 <<
-/Contents 20 0 R /MediaBox [ 0 0 595.2756 841.8898 ] /Parent 15 0 R /Resources <<
+/Contents [20 0 R 26 0 R] /MediaBox [ 0 0 595.2756 841.8898 ] /Parent 15 0 R /Resources <<
 /Font 1 0 R /ProcSet [ /PDF /Text /ImageB /ImageC /ImageI ] /XObject <<
 /FormXob.bc78499c3a4f4f4739a808b8ec8cd00f 11 0 R
 >>
@@ -118,7 +118,7 @@ endobj
 14 0 obj
 <<
 /Author (DEEPER) /CreationDate (D:20261207122846+00'00') /Creator (anonymous) /Keywords () /ModDate (D:20261207122846+00'00') /Producer (ReportLab PDF Library - \(opensource\)) 
-  /Subject (unspecified) /Title (DEEPER Decision Trees: Domains A\205E) /Trapped /False
+  /Subject (unspecified) /Title (DEEPER Decision Trees v0.7.0 \(draft\)) /Trapped /False
 >>
 endobj
 15 0 obj
@@ -161,29 +161,88 @@ endobj
 stream
 Gaoes+V)CD$jBJq;u@<):?"/iS[tPX8HGTG\$.:7mLLY04S0g7N-ORh\5b(M6qjO";1bH)E3Jo12-WU_h6&4O_)Maa,&\AnMnfQLa8CqKCnZ,O1%TcbQS'T=WN8fYY5W&$fI&fgoEXX\*F&~>endstream
 endobj
+21 0 obj
+<</Type /Font /Subtype /Type1 /BaseFont /Helvetica /Encoding /WinAnsiEncoding>>
+endobj
+22 0 obj
+<</Length 101>>
+stream
+/Artifact BMC
+q
+BT /FStamp 8 Tf 0.38 g 245.83 31.50 Td (v0.7.0 \267 draft December 2026) Tj ET
+Q
+EMC
+endstream
+endobj
+23 0 obj
+<</Length 101>>
+stream
+/Artifact BMC
+q
+BT /FStamp 8 Tf 0.38 g 245.83 31.50 Td (v0.7.0 \267 draft December 2026) Tj ET
+Q
+EMC
+endstream
+endobj
+24 0 obj
+<</Length 101>>
+stream
+/Artifact BMC
+q
+BT /FStamp 8 Tf 0.38 g 245.83 31.50 Td (v0.7.0 \267 draft December 2026) Tj ET
+Q
+EMC
+endstream
+endobj
+25 0 obj
+<</Length 101>>
+stream
+/Artifact BMC
+q
+BT /FStamp 8 Tf 0.38 g 245.83 31.50 Td (v0.7.0 \267 draft December 2026) Tj ET
+Q
+EMC
+endstream
+endobj
+26 0 obj
+<</Length 101>>
+stream
+/Artifact BMC
+q
+BT /FStamp 8 Tf 0.38 g 245.83 31.50 Td (v0.7.0 \267 draft December 2026) Tj ET
+Q
+EMC
+endstream
+endobj
 xref
-0 21
+0 27
 0000000000 65535 f 
-0000000061 00000 n 
-0000000092 00000 n 
-0000000199 00000 n 
-0000414157 00000 n 
-0000414425 00000 n 
-0000633265 00000 n 
-0000633533 00000 n 
-0000942762 00000 n 
-0000943030 00000 n 
-0001196873 00000 n 
-0001197142 00000 n 
-0001417129 00000 n 
-0001417399 00000 n 
-0001417469 00000 n 
-0001417757 00000 n 
-0001417843 00000 n 
-0001418078 00000 n 
-0001418313 00000 n 
-0001418550 00000 n 
-0001418786 00000 n 
+0000000015 00000 n 
+0000000060 00000 n 
+0000000167 00000 n 
+0000414125 00000 n 
+0000414402 00000 n 
+0000633242 00000 n 
+0000633519 00000 n 
+0000942748 00000 n 
+0000943025 00000 n 
+0001196868 00000 n 
+0001197146 00000 n 
+0001417133 00000 n 
+0001417412 00000 n 
+0001417482 00000 n 
+0001417771 00000 n 
+0001417857 00000 n 
+0001418092 00000 n 
+0001418327 00000 n 
+0001418564 00000 n 
+0001418800 00000 n 
+0001419036 00000 n 
+0001419132 00000 n 
+0001419282 00000 n 
+0001419432 00000 n 
+0001419582 00000 n 
+0001419732 00000 n 
 trailer
 <<
 /ID 
@@ -192,8 +251,8 @@ trailer
 
 /Info 14 0 R
 /Root 13 0 R
-/Size 21
+/Size 27
 >>
 startxref
-1419022
+1419882
 %%EOF
